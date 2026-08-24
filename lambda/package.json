@@ -1,0 +1,9 @@
+{
+  "name": "teletweet-form-handler",
+  "version": "0.1.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "description": "API Gateway -> Lambda handler for the demo/contact form. AWS SDK v3 is provided by the nodejs20.x runtime, so there are no bundled dependencies.",
+  "main": "index.mjs"
+}

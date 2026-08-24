@@ -1,0 +1,2 @@
+Fill url in src/lib/site.ts url with actual one after getting from cloudfront
+fromEndpoint: Set at build time from Terraform outputs, or fallback to empty string if not set

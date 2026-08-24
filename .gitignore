@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+lambda/node_modules/
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+
+# Production build artifacts
+lambda/dist/
+lambda/*.zip
+
+# Terraform
+infra/.terraform/
+*.tfstate
+*.tfstate.*
+infra/terraform.tfvars
+crash.log
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# misc
+.DS_Store
+*.log
+.vscode/
+.idea/
