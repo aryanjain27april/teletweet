@@ -1,12 +1,12 @@
 variable "project_name" {
-  type = string
-  default = "teletweet-marketix"
+  type        = string
+  default     = "teletweet-marketix"
   description = "Prefix used for naming all resources"
 }
 
 variable "aws_region" {
-  type = string
-  default = "ap-south-1"
+  type        = string
+  default     = "ap-south-1"
   description = "Primary AWS Region"
 }
 
@@ -37,7 +37,29 @@ variable "github_repo" {
 
 variable "allowed_origin" {
   type        = string
-  description = "Origin allowed to call the form API (your site URL, e.g. https://dooo.cloudfront.net)."
+  description = "Origin allowed to call the form API. '*' falls back to the provisioned CloudFront HTTPS origin."
+}
+
+variable "lead_retention_days" {
+  type        = number
+  default     = 90
+  description = "Number of days to retain submitted leads in the live DynamoDB table."
+
+  validation {
+    condition     = var.lead_retention_days >= 1
+    error_message = "lead_retention_days must be at least 1."
+  }
+}
+
+variable "form_rate_limit_per_minute" {
+  type        = number
+  default     = 20
+  description = "Maximum form submissions per source IP in each one-minute window."
+
+  validation {
+    condition     = var.form_rate_limit_per_minute >= 1
+    error_message = "form_rate_limit_per_minute must be at least 1."
+  }
 }
 
 variable "price_class" {

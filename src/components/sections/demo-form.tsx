@@ -70,6 +70,19 @@ export function DemoForm() {
       </p>
  
       <form onSubmit={handleSubmit} className="mt-6 space-y-3">
+        <div
+          aria-hidden="true"
+          className="absolute -left-[10000px] h-px w-px overflow-hidden"
+        >
+          <label htmlFor="company-website">Leave this field empty</label>
+          <input
+            id="company-website"
+            name="companyWebsite"
+            type="text"
+            autoComplete="off"
+            tabIndex={-1}
+          />
+        </div>
         <Input name="name" placeholder="Full name" required autoComplete="name" />
         <Input
           name="email"
@@ -119,4 +132,3 @@ export function DemoForm() {
     </div>
   );
 }
- 

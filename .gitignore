@@ -13,6 +13,7 @@ lambda/*.zip
 
 # Terraform
 infra/.terraform/
+infra/build/
 *.tfstate
 *.tfstate.*
 infra/terraform.tfvars

@@ -15,7 +15,7 @@ export const site = {
     line2: "Bengaluru 560 100, Karnataka, India",
   },
   // Set at build time from Terraform outputs, or fallback to empty string if not set
-  formEndpoint: process.env.NEXT_PUBLIC_FROM_ENDPOINT ?? "",
+  formEndpoint: process.env.NEXT_PUBLIC_FORM_ENDPOINT ?? "",
 } as const;
 
 export function waLink(message: string) {
