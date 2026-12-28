@@ -16,8 +16,8 @@ export function Hero() {
         <img
           src="/header-banner.webp"
           alt="TeleTweet MarketiX – Bulk Messaging Services: Bulk SMS, WhatsApp Business API, RCS, SMS API, Premium WhatsApp, Voice Calls and Email"
-          width={1568}
-          height={470}
+          width={1600}
+          height={480}
           className="h-auto w-full max-w-5xl rounded-2xl shadow-card"
           loading="eager"
         />
@@ -48,7 +48,7 @@ export function Hero() {
         </div>
 
         {/* 3. Demo form — moved to the bottom, centered */}
-        <div id="demo" className="w-full max-w-md scroll-mt-24">
+        <div id="demo" className="w-full max-w-md scroll-mt-24 text-left">
           <DemoForm />
         </div>
       </div>
