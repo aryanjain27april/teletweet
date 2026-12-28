@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://REPLACE_WITH_SITE_URL/Sitemap.xml
+Sitemap: https://teletweet.com/sitemap.xml

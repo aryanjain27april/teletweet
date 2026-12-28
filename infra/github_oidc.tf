@@ -39,11 +39,11 @@ data "aws_iam_policy_document" "github_assume" {
     }
 
     condition {
-      test     = "StringLike"
+      test     = "StringEquals"
       variable = "token.actions.githubusercontent.com:sub"
 
       values = [
-        "repo:${var.github_org}@61507836/${var.github_repo}@1344309127:*"
+        "repo:${var.github_org}@61507836/${var.github_repo}@1344309127:ref:refs/heads/main"
       ]
     }
   }
