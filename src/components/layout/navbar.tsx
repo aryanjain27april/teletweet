@@ -29,7 +29,7 @@ export function Navbar() {
       )}
     >
       <nav className="container-tight flex h-16 items-center justify-between">
-        <a href="#top" aria-label="TeleTweet home">
+        <a href="#top" aria-label="TeleTweet Marketix home">
           <Logo />
         </a>
 

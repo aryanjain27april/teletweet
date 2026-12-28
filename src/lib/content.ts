@@ -38,6 +38,16 @@ export const heroBadges = [
   "PAN India Coverage",
 ];
 
+export const heroServices = [
+  "Bulk SMS",
+  "WhatsApp API",
+  "RCS",
+  "SMS API",
+  "Premium WhatsApp",
+  "Voice Calls",
+  "Email",
+];
+
 export type Feature = { icon: LucideIcon; title: string; body: string; };
 
 export const whyUs: Feature[] = [
